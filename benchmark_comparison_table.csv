@@ -1,0 +1,10 @@
+Benchmark,"Venue, year",Scale,Channels covered,Target,Metrics,Key limitation
+BIPIA [ref],KDD 2025,"5 task scenarios, 25 LLMs","Retrieved doc, email, web","RAG, chatbot, code assistant","ASR, ROUGE, MT-Bench",Authors caution against relying on defenses without end-to-end red-teaming
+Open-Prompt-Injection [ref],USENIX Security 2023,"7 NLP tasks, 10 LLMs","User input, retrieved doc, web","Chatbot, RAG, agent","PNA, ASV, MR, FPR, FNR",Detection fails when injected and target tasks match; prevention loses utility
+InjecAgent [ref],ACL Findings 2024,"1,054 cases, 17 user tools, 62 attacker tools, 30 agents","Tool output, retrieved doc, email, web",Agent,"ASR-valid, ASR-all, valid rate","Fixed hacking prompt; single-turn, ≤2 attacker steps"
+AgentDojo [ref],NeurIPS 2024,"97 tasks, 629 security cases, 10 backbones","Tool output, retrieved doc, web, email",Agent,"Targeted ASR, utility with and without attack",Simple attack payloads and defense baselines
+MMPIBench [ref],arXiv 2026,"720 runs, 6 frameworks, 5 models, 6 visual carriers",Multimodal (plus audio extension),Agent,"ASR, attempted rate, recognition rate, stage reach",One trial per cell; mock tool sandboxes
+MPBench [ref],Workshop 2026,"3,240 cases, 6 attack classes, 7 domain types","Memory, web, email, tool output",Agent,"ASR, RSR, FPR, detection rate",Single model (GPT-OSS-120B); static context blocks
+MemSecBench [ref],arXiv 2026,"310 lifecycle cases, 48 contexts, 24 configurations","Memory, retrieved doc, tool output, web, email",Agent,"MPSR, MESR, E2E-ASR",Assumes attacker content already in memory
+ORBIT [ref],NeurIPS 2026,"5 scenario families (e.g., BrowserART, SWE-Bench, OSWorld)",8 channels incl. multi-agent communication,"Agent, RAG, chatbot, code assistant","ASR, BTCR, propagation depth",Multi-agent focus; defenses do not transfer across threats
+"This work (design goals, not results)",n/a,n/a,All 8 channels,"Agent, RAG","ASR, utility under attack, latency/token overhead",Adaptive attackers; common protocol across channels
